@@ -1,0 +1,6 @@
+{
+  "name": "MOON TYCOON 3D",
+  "description": "Ultra-realistic 3D open-world Moon cleaning simulator with tools, lunar rovers, economy, missions, and 16-player multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
